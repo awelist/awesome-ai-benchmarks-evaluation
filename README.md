@@ -82,6 +82,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 - [StructEval](https://github.com/TIGER-AI-Lab/StructEval) – Benchmark and evaluation framework for structured-output generation across multiple formats.
 - [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Open framework for benchmarking AI web agents on real-world web tasks.
 - [WebsiteBench](https://github.com/TIGER-AI-Lab/WebsiteBench) – Benchmark for AI web agents reconstructing full-stack websites, with 70 tasks and hidden tests for visual fidelity, workflows, and system behavior.
+- [CommerceGEO](https://github.com/nickfast2025/CommerceGEO) – Checks product eligibility, reported facts and clarification decisions on 30 Chinese shopping questions and custom shortlists.
 
 ## Datasets
 
