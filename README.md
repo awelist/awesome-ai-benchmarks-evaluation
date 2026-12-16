@@ -27,6 +27,7 @@ _Support ongoing maintenance and curation via [GitHub Sponsors](https://github.c
 
 ## General LLM Benchmarks
 
+- [FDA MAUDE classification benchmark](https://gridlinegpu.com/benchmarks/fda-maude) – Benchmark for coding FDA MAUDE medical device adverse event reports into event type, device problem, patient problem and medical specialty, with public splits, gold labels and scorer; 1,800 test reports from July–September 2026.
 - [HELM](https://crfm.stanford.edu/helm/latest/) – Holistic evaluation of LLMs across dozens of tasks and domains.
 - [LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness) – Standardized benchmarking suite for language models.
 - [OpenLLM Leaderboard (HuggingFace)](https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard) – Public leaderboard for open-source LLM performance.
